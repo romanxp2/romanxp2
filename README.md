@@ -1,7 +1,7 @@
 <!-- Header Banner (Cloudflare-hosted, fast & reliable on GitHub) -->
 <p align="center">
   <a href="https://onemarketers.com/freelancers/52">
-    <img src="https://placehold.co/1200x260/4F46E5/FFFFFF.png?text=Web+Development+VA%0A15+Specialized+Services+%E2%80%A2+100%25+Satisfaction+%26+Money-Back+Guarantee&font=montserrat" width="100%" alt="Web Development VA Banner" />
+    <img src="https://placehold.co/1200x260/4F46E5/FFFFFF.png?text=Web+Development+VA%0A+Specialized+Services+%E2%80%A2+100%25+Satisfaction+%26+Money-Back+Guarantee&font=montserrat" width="100%" alt="Web Development VA Banner" />
   </a>
 </p>
 
