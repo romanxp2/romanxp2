@@ -1,18 +1,20 @@
-<!-- Header Wave Banner -->
+<!-- Header Banner (Cloudflare-hosted, fast & reliable on GitHub) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:4F46E5,100:10B981&height=220&section=header&text=Web%20Development%20VA&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=15%20Specialized%20Services%20%E2%80%A2%20100%25%20Satisfaction%20%26%20Money-Back%20Guarantee&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Web Development VA Banner" />
+  <a href="https://onemarketers.com/freelancers/52">
+    <img src="https://placehold.co/1200x260/4F46E5/FFFFFF.png?text=Web+Development+VA%0A15+Specialized+Services+%E2%80%A2+100%25+Satisfaction+%26+Money-Back+Guarantee&font=montserrat" width="100%" alt="Web Development VA Banner" />
+  </a>
 </p>
 
 <!-- Animated Typing Tagline -->
 <p align="center">
-  <a href="https://your-website-link.com">
+  <a href="https://onemarketers.com/freelancers/52">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=720&lines=Full-Stack+Web+Development+%26+Dedicated+VA+Support;WordPress%2C+Shopify%2C+React%2C+Vue%2C+Node.js%2C+Python+%26+PHP;Technical+SEO%2C+Speed+Optimization+%26+CRM+Automation;Transparent+Hourly+Pricing+Starting+at+%244.50%2Fhr" alt="Typing SVG" />
   </a>
 </p>
 
 <!-- Action & Trust Badges -->
 <p align="center">
-  <a href="https://your-website-link.com">
+  <a href="https://onemarketers.com/freelancers/52">
     <img src="https://img.shields.io/badge/Hire_a_Team_Member-6366F1?style=for-the-badge&logo=rocket&logoColor=white" alt="Hire a Team Member" />
   </a>
   <img src="https://img.shields.io/badge/100%25_Satisfaction-10B981?style=for-the-badge&logo=checkmarx&logoColor=white" alt="100% Satisfaction Guarantee" />
@@ -182,18 +184,20 @@
 </p>
 
 <p align="center">
-  <a href="https://your-website-link.com">
+  <a href="https://onemarketers.com/freelancers/52">
     <img src="https://img.shields.io/badge/🌐_View_Plans_&_Hire_Now-6366F1?style=for-the-badge" alt="View Plans" />
   </a>
-  <a href="mailto:hello@your-domain.com">
+  <a href="mailto:romanxp9@gmail.com">
     <img src="https://img.shields.io/badge/✉️_Email_Us-10B981?style=for-the-badge" alt="Email Us" />
   </a>
-  <a href="https://linkedin.com/in/your-profile">
+  <a href="https://www.linkedin.com/in/md-roman-miah-05541095">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
-<!-- Footer Wave Banner -->
+---
+
+<!-- Footer Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,50:4F46E5,100:6366F1&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://placehold.co/1200x80/10B981/FFFFFF.png?text=Web+Development+VA+%E2%80%A2+100%25+Satisfaction+%26+Money-Back+Guarantee&font=montserrat" width="100%" alt="Footer Banner" />
 </p>
