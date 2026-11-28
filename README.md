@@ -1,7 +1,7 @@
 <!-- Header Banner (Cloudflare-hosted, fast & reliable on GitHub) -->
 <p align="center">
   <a href="https://onemarketers.com/freelancers/52" target="_blank">
-    <img src="https://images.businessdevs.org/uploads/2/2026/11/28/eae59dbc4c39d0efceb6b1991ba01713.jpg" width="100%" alt="Web Development VA Banner" />
+    <img src="https://images.businessdevs.org/uploads/2/2026/11/28/17d3ae6c79b934342f1e6cb99fb2ab99.jpg" width="100%" alt="Web Development VA Banner" />
   </a>
 </p>
 
