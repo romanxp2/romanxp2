@@ -19,7 +19,7 @@
   </a>
   <img src="https://img.shields.io/badge/100%25_Satisfaction-10B981?style=for-the-badge&logo=checkmarx&logoColor=white" alt="100% Satisfaction Guarantee" />
   <img src="https://img.shields.io/badge/Money--Back_Guarantee-059669?style=for-the-badge&logo=shield&logoColor=white" alt="Money-Back Guarantee" />
-  <img src="https://img.shields.io/badge/Starting_At-$4.50%2Fhr-1E293B?style=for-the-badge" alt="Starting at $4.50/hr" />
+  <img src="https://img.shields.io/badge/Starting_At-$4.50%2Fhr-1E293B?style=for-the-badge" alt="Starting at $10.00/hr" />
 </p>
 
 <!-- Quick Navigation -->
